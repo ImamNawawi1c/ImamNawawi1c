@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎯I'm currently want to be Cybersecurity <br>🔭 I’m currently working on develop some Application d<br>🌱 I’m currently learning Programming languages(Python, C, Java)<br>💬 You can catch me, just follow my instagram https://www.instagram.com/imam_nw11?igsh=YWgybTk4ZGUzMTh3<br>💥My advantages is that I can speak several languages, such as English, Spanish, and I also know many European languages.<br>⚽My current goal is to pursue experience about IT outside the village/city or country maybe.<br>⚡Fun fact about me, that i just like football and real madrid
+🎯I'm currently want to be Cybersecurity <br>🔭 I’m currently working on develop some Application <br>🌱 I’m currently learning Programming languages(Python, C, Java)<br>💬 You can catch me, just follow my instagram https://www.instagram.com/imam_nw11?igsh=YWgybTk4ZGUzMTh3<br>💥My advantages is that I can speak several languages, such as English, Spanish, and I also know many European languages.<br>⚽My current goal is to pursue experience about IT outside the village/city or country maybe.<br>⚡Fun fact about me, that i just like football and real madrid
 
 
 ## 🌐 Socials:
