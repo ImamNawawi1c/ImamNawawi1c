@@ -18,15 +18,12 @@
 ![](https://streak-stats.demolab.com?user=ImamNawawi1c&theme=tokyonight)
 ![](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ImamNawawi1c&theme=tokyonight&layout=compact)
 
-
-
 ### ✍️ Quote
 <p align="left">
   <img src="https://raw.githubusercontent.com/ImamNawawi1c/ImamNawawi1c/main/Quote.png" height="300" />
   &nbsp;&nbsp;
-  <img src="https://github.com/user-attachments/assets/f71b7bd1-e326-49fc-9541-47eaf103d977" alt="m ali" height="300" />
+  <img src="https://github.com/user-attachments/assets/f71b7bd1-e326-49fc-9541-47eaf103d977" alt="m ali" width="220" height="300" />
 </p>
-
 
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
