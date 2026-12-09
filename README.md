@@ -24,7 +24,4 @@
 ![](https://raw.githubusercontent.com/ImamNawawi1c/ImamNawawi1c/main/Quote.png)
 
 
-
-
-
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
