@@ -22,6 +22,8 @@
 
 ### ✍️  Quote
 ![](https://raw.githubusercontent.com/ImamNawawi1c/ImamNawawi1c/main/Quote.png)
+<img src="https://raw.githubusercontent.com/ImamNawawi1c/ImamNawawi1c/main/m.ali.jpg" height="400" />
+
 
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
