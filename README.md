@@ -22,7 +22,7 @@
 
 ### ✍️  Quote
 ![](https://raw.githubusercontent.com/ImamNawawi1c/ImamNawawi1c/main/Quote.png)
-<img src="https://raw.githubusercontent.com/ImamNawawi1c/ImamNawawi1c/main/m.ali.jpg" height="400" />
+<img width="720" height="1440" alt="m ali" src="https://github.com/user-attachments/assets/f71b7bd1-e326-49fc-9541-47eaf103d977" />
 
 
 
